@@ -33,3 +33,11 @@ The queries.js file contains full set of database operations such as:
   # Built With:
   - MongoDB 
   - MongoDB Shell
+ 
+  # Repository Contents
+- `queries.js` — Complete MongoDB shell script containing database creation, collection setup, sample document inserts, and all aggregation queries.
+- `README.md` — Project overview and data model explanation.
+
+# How to Run
+1. Open MongoDB Shell (`mongosh`).
+2. Copy the contents of `queries.js` and paste into the shell, or run:
